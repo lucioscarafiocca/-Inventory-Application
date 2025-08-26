@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+
+  <body>
+    <h1>Select Parameters</h1>
+    <form action="/update/category" method="post">
+      <label for="title">Category name</label>
+      <input
+        type="text"
+        name="title"
+        id="title"
+        value="<%= title %>"
+        required
+      />
+      <input
+        type="text"
+        name="categoryname"
+        id="categoryname"
+        value="<%= title %>"
+        hidden
+      />
+      <%- include('./partials/updatecheckbox', {types: types[0], name : 'genre',
+      checks: checks}) %> <%- include('./partials/updatecheckbox', {types:
+      types[2], name : 'publisher',checks: checks}) %> <%-
+      include('./partials/updatecheckbox', {types: types[1], name :
+      'game',checks: checks}) %>
+      <button>Submit</button>
+    </form>
+  </body>
+</html>

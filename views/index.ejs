@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <% categories.forEach(name => { %>
+    <a href="/category/<%= name.name %>"><%= name.name %></a>
+    <form action="/update/category/<%= name.name %>" method="get">
+      <button>Update</button>
+    </form>
+    <form action="/delete/category/<%= name.name %>" method="post">
+      <button>Delete</button>
+    </form>
+    <% }) %>
+    <form action="/new/category" method="get">
+      <button>Make new category</button>
+    </form>
+    <form action="/new/game" method="get">
+      <button>Make new game</button>
+    </form>
+    <form action="/games" method="get">
+      <button>Check all games</button>
+    </form>
+  </body>
+</html>

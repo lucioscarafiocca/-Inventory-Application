@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="/update/game" method="post">
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" value="<%= game.game %>" />
+      <label for="year">Year:</label>
+      <input
+        type="text"
+        name="year"
+        id="year"
+        value="<%= game.year %>"
+        required
+      />
+      <label for="genre">Genre:</label>
+      <input
+        type="text"
+        name="genre"
+        id="genre"
+        value="<%=game.genre  %>"
+        required
+      />
+      <label for="publisher">Publisher:</label>
+      <input
+        type="text"
+        name="publisher"
+        id="publisher"
+        value="<%= game.publisher %>"
+        required
+      />
+      <label for="gamemode">Gamemode:</label>
+      <input
+        type="text"
+        name="gamemode"
+        id="gamemode"
+        value="<%= game.gamemode %>"
+        required
+      />
+      <input type="hidden" name="id" id="id" value="<%= game.id %>" />
+      <button>Submit</button>
+    </form>
+  </body>
+</html>

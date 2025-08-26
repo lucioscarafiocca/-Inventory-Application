@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <%types.forEach(type => { %>
+    <input
+      type="checkbox"
+      name="<%=name%>"
+      id="<%= type[name] %>"
+      value="<%=type[name]%>"
+    />
+    <label for="<%type[name]%>"> <%= type[name] %></label>
+    <script>
+      "<%-checks%>".split(",").forEach((element) => {
+        let a = document.querySelector(`#${element}`)
+        a.checked = true
+      })
+    </script>
+    <% }) %>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+<%types.forEach(type => { %>
+<input
+  type="checkbox"
+  name="<%=name%>"
+  id="<%= type[name] %>"
+  value="<%=type[name]%>"
+/>
+<label for="<%type[name]%>"> <%= type[name] %></label>
+<% }) %> <%= %>

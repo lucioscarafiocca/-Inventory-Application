@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <ul>
+      <% games.forEach(game => { %>
+      <li><%= game[0].game %></li>
+      <li><%= game[0].year %></li>
+      <li><%= game[0].gamemode %></li>
+      <li><%= game[0].genre%></li>
+      <li><%= game[0].publisher %></li>
+      <% }) %>
+    </ul>
+  </body>
+</html>

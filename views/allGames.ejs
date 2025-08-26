@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <ul>
+      <% games.forEach(game => { %>
+      <li><%= game.game %></li>
+      <li><%= game.year %></li>
+      <li><%= game.gamemode %></li>
+      <li><%= game.genre%></li>
+      <li><%= game.publisher %></li>
+      <form action="/update/game/<%= game.game %>" method="get">
+        <button>Update</button>
+      </form>
+      <form action="/delete/<%= game.game %>" method="post">
+        <button>Delete</button>
+      </form>
+      <% }) %>
+    </ul>
+  </body>
+</html>

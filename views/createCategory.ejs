@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Select Parameters</h1>
+    <form action="/new/category" method="post">
+      <label for="title">Category name</label>
+      <input type="text" name="title" id="title" required />
+      <%- include('./partials/checkbox', {types: types[0], name : 'genre'}) %>
+      <%- include('./partials/checkbox', {types: types[2], name : 'publisher'})
+      %> <%- include('./partials/checkbox', {types: types[1], name : 'game'}) %>
+      <button>Submit</button>
+    </form>
+  </body>
+</html>
